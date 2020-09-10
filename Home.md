@@ -24,10 +24,10 @@ You should then be able to view an instance in your browser.It should currently 
 🚀 More information about the Gatsby starter can be found [here](https://www.gatsbyjs.com/docs/)
 
 ## CSS Modules
-We are using CSS modules for styling the components. What are CSS modules you might be asking? It's just regular css with a .module.css extension (example: about.module.css) that is scoped to the page/component you apply it to. 
+We are using ```CSS Modules``` for styling the components. What are CSS modules you might be asking? It's just regular css with a ```.module.css``` extension (example: about.module.css) that is scoped to the page/component you apply it to. 
 [Series on CSS modules from CSS tricks](https://css-tricks.com/css-modules-part-1-need/)
 
-The main advantage of CSS modules over regular CSS is that all of us can work on a component/page without worrying about if we are going to interfere with other members CSS.
+The main advantage of ```CSS modules``` over regular CSS is that all of us can work on a component/page without worrying about if we are going to interfere with other members CSS.
 
 Here is how an example workflow will look, let's say you are designing the Navbar component, this will reside in the components folder, create a new file call Navbar.module.css and this is where all of the styles pertaining to the Navbar.js component will go. Make sure to import the styles you just created into the Navbar.js component and thats it.
 
