@@ -29,6 +29,8 @@ We are using CSS modules for styling the components. What are CSS modules you mi
 
 The main advantage of CSS modules over regular CSS is that all of us can work on a component/page without worrying about if we are going to interfere with other members CSS.
 
+Here is how an example workflow will look, let's say you are designing the Navbar component, this will reside in the components folder, create a new file call Navbar.module.css and this is where all of the styles pertaining to the Navbar.js component will go. Make sure to import the styles you just created into the Navbar.js component and thats it.
+
 This is just a proposal, so try it out and see if you like it!
 
 ## TODO Tomorrow
