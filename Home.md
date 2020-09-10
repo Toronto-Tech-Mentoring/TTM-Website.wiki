@@ -17,12 +17,14 @@ This should install the **gatsby cli** but in the case that it doesn't, run:
 You can serve up your local dev environment now through
 ```gatsby develop```
 
-You should then be able to view an instance in your browser.
+You should then be able to view an instance in your browser.It should currently look like:
+![](https://github.com/Toronto-Tech-Mentoring/TTM-Gatsby/blob/master/Landing-Page.png)
 
 ### Docs
+🚀 More information about the Gatsby starter can be found [here](https://www.gatsbyjs.com/docs/)
 
 ## CSS Modules
-..Rishi
+We are using CSS modules for styling the components. 
 
 Reason:
 
@@ -32,4 +34,3 @@ Reason:
 Netlify deployment
 Base Global Styles
 
-![](https://github.com/Toronto-Tech-Mentoring/TTM-Gatsby/blob/master/Landing-Page.png)
