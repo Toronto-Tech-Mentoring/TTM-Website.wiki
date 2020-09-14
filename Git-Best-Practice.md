@@ -27,7 +27,7 @@ If you are familiar with rebase or other approaches, please feel free to use wha
 
 5) Start working on your feature on your newly created feature branch
 
-6) When committing, add the URL of the trello ticket you worked on to the message
+6) When committing, add the URL of the trello ticket you worked on to the message (git commit -m "https://trello.com/c/LzqFWhck This is a new commit")
 
 7) Once you are done with the feature, commit and push it to the remote repository (**git push -u origin <firstNameInitial_LastName/featureName**)
 
