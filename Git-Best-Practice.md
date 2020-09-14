@@ -1,8 +1,18 @@
 This is just only one way to ensure all your branches are up to date with the master branch, meaning less conflicts to resolve :) 
 
-If you are familiar with rebase or other approaches, please feel free to use whatever you prefer.
+If you are familiar with rebase or other approaches, please feel free to use whatever you prefer. The basic idea of this git workflow is as follow:
 
-# Steps 
+* Pull from **remote** master to **local** master
+* Merge **local** master to your own local branch
+* Create another local branch from your own personal local branch for a specific feature
+* Work on the feature on that new branch
+* Commit, create upstream of that feature branch and push
+* Create and review pull request
+* Merge to **remote** master
+* Repeat
+
+
+# Detailed Steps 
 
 ***
 
