@@ -2,6 +2,10 @@ This is just only one way to ensure all your branches are up to date with the ma
 
 If you are familiar with rebase or other approaches, please feel free to use whatever you prefer.
 
+# Steps 
+
+***
+
 1) (Before starting to work on your feature) From your local master branch, pull from remote master branch to ensure all changes are up to date. (**git checkout master -> git pull origin master**)
 
 2) Switch over to your own local branch (**git checkout yourbranch**), or create one if you have not done so, and merge master to your own branch (**git merge master**).
@@ -22,3 +26,5 @@ If you are familiar with rebase or other approaches, please feel free to use wha
 9) Once merged to master, repeat step 1 - 8 for your next feature.
 
 Feel free to delete your own unused remote branches once you are done with specific feature. 
+
+***
