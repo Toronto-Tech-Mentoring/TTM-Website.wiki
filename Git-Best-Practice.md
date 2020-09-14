@@ -8,7 +8,7 @@ If you are familiar with rebase or other approaches, please feel free to use wha
 * Work on the feature on that new branch
 * Commit, create upstream of that feature branch and push
 * Create and review pull request
-* Merge to **remote** master
+* Merge changes from pull request to **remote** master
 * Repeat
 
 
