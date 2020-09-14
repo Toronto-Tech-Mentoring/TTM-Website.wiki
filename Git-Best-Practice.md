@@ -27,11 +27,11 @@ If you are familiar with rebase or other approaches, please feel free to use wha
 
 5) Start working on your feature on your newly created feature branch
 
-6) When committing, add the URL of the trello ticket you worked on to the message (git commit -m "https://trello.com/c/LzqFWhck This is a new commit")
+6) When committing, add the URL of the trello ticket you worked on to the message (**git commit -m "https://trello.com/c/LzqFWhck This is a new commit"**)
 
 7) Once you are done with the feature, commit and push it to the remote repository (**git push -u origin <firstNameInitial_LastName/featureName**)
 
-8) Create a pull request (PR) and add 2 reviewers on Github to ensure there are no conflicts or problems with your feature before merging with master.
+8) Create a pull request (PR) on Github and add 2 reviewers to ensure there are no conflicts or problems with your branch before merging with master.
 
 9) Once merged to master, repeat step 1 - 8 for your next feature.
 
