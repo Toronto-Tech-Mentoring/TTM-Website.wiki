@@ -17,13 +17,14 @@ This should install the **gatsby cli** but in the case that it doesn't, run:
 You can serve up your local dev environment now through
 ```gatsby develop```
 
-You should then be able to view an instance in your browser.It should currently look like:
-![](https://github.com/Toronto-Tech-Mentoring/TTM-Gatsby/blob/master/Landing-Page.png)
 
 ### Docs
 🚀 More information about the Gatsby starter can be found [here](https://www.gatsbyjs.com/docs/)
 
-## CSS Modules
+## CSS Styling
+### Photos and Illustrations
+Please use SVG's when possible and through the CTTO Figma File.
+### CSS Modules
 We are using ```CSS Modules``` for styling the components. What are CSS modules you might be asking? It's just regular css with a ```.module.css``` extension (example: about.module.css) that is scoped to the page/component you apply it to. 
 [Series on CSS modules from CSS tricks](https://css-tricks.com/css-modules-part-1-need/)
 
@@ -33,8 +34,6 @@ Here is how an example workflow will look, let's say you are designing the Navba
 
 This is just a proposal, so try it out and see if you like it!
 
-## TODO Tomorrow
-
-Netlify deployment
-Base Global Styles
+### Deployment
+This site is deployed on **Netlify** and there is automatic deployment whenever a PR is merged into the _master_ branch! 
 
