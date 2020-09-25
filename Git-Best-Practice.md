@@ -41,4 +41,4 @@ The basic idea of this git workflow is as follow:
 Feel free to delete your own unused remote branches once you are done with specific feature. 
 
 ***
-## [Git Interactive Practice site] (https://learngitbranching.js.org/)
+## [Git Interactive Practice site](https://learngitbranching.js.org/)
