@@ -8,5 +8,5 @@ import SomeClass from '../../src/component';
 ```
 
 ## Naming Conventions
-Class - CamelCase
-Function & Variables - lowerCamelCase
+- Class - CamelCase
+- Function & Variables - lowerCamelCase
