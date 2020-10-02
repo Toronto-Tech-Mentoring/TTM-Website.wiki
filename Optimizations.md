@@ -21,7 +21,7 @@ const WebFontConfig = {
         WebFontLoader.load(WebFontConfig);
     })
 ```
-it should be noted that the import should be done like this to avoid any 'window not defined in server rendering' errors.
+it should be noted that the import should be done like this to avoid any 'window not defined in server rendering' errors. [Source](https://github.com/typekit/webfontloader/issues/383)
 
 ## Server Side Rendering
 This one I am not too sure how it works yet. Essentially using react hooks and specifically `effects` to simulate a `componentDidMount` function that is available in React. So it checks to see if the components are loaded first and then shows the html children. It will not show anything until the react components are loaded. It can be made into an abstract class and wrapped around other components to provide this speed boost. Source can be found [here](https://joshwcomeau.com/react/the-perils-of-rehydration/)
@@ -50,4 +50,20 @@ function ClientSideRendering({children, ...delegated}) {
 }
 
 export default ClientSideRendering;
+```
+
+## SVG Optimisation
+
+It seems the loading SVGs as img tags creates a longer loading time for the images. All the other html elements are rendered before them. Sometimes the alt-text is even shown in place of the image before it loads. This didn't seem to be a network issue as the files were stored locally. In order to fix this issue, load the SVGs as components. Read more about them [here](https://blog.logrocket.com/how-to-use-svgs-in-react/) for general react and [here for gatsby specific](https://www.gatsbyjs.com/plugins/gatsby-plugin-react-svg/).
+
+Basically for gatsby, it involves adding a plugin called `gatsby-plugin-react-svg` (`npm install --save gatsby-plugin-react-svg`) and adding this to the plugins in `gatsby-config.js`
+```
+{
+      resolve: "gatsby-plugin-react-svg",
+      options: {
+        rule: {
+          include: /(skyline|timeline|bottom-line)/,
+        },
+      },
+    }
 ```
