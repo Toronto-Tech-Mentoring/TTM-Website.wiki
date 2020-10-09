@@ -37,3 +37,24 @@ This is just a proposal, so try it out and see if you like it!
 ### Deployment
 This site is deployed on **Netlify** and there is automatic deployment whenever a PR is merged into the _master_ branch! 
 
+### Following Figma design
+
+To be close to the visual and aesthetic effect desired by the designer or client, sections, images and fonts sizes and ratio should be close to figma definition. That's mean heights, widths, margins should not be much different from Figama markup. Ask to another developer or the designer if not found.
+
+We recommend to use standard constant values for font sizes instead of css calc formulas. 
+
+### Clean code
+
+- Make your code easy to read and to follow for yourself and other developers.
+- Use mingful names for components, classes, functions and variables.
+- To be consistent programmers should follow each other and try to harmonize practices, techniques and styles.
+- When necessary explain your code with comments.
+- Review your code before commiting. 
+- Do not push commented out code except it is someone else code you need to isolate to fix an issue. 
+- Fix all the warnings caused by your code.
+- Delete replaced solutions, preferably before its replacement.
+
+
+
+
+
