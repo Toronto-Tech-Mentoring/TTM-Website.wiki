@@ -11,6 +11,6 @@ import SomeClass from '../../src/component';
 ```
 
 ## Naming Conventions
-- Class - CamelCase
+- Class and components - UpperCamelCase
 - Function & Variables - lowerCamelCase
-
+- CSS classes - dashed-names (DO NOT USE single letter names or non descriptive)
