@@ -67,3 +67,6 @@ Basically for gatsby, it involves adding a plugin called `gatsby-plugin-react-sv
       },
     }
 ```
+
+### NOTE ON USING PNGs
+Images that are normally pngs should not be exported as SVGs from figma. This creates a huge delay in loading when the plugin tries to render an SVG that is normally a png. Instead import the png but make sure that the name of the png does not include any string that is referenced in the gatsby-config.js for the `gatsby-plugin-react-svg`
