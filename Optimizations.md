@@ -70,3 +70,9 @@ Basically for gatsby, it involves adding a plugin called `gatsby-plugin-react-sv
 
 ### NOTE ON USING PNGs
 Images that are normally pngs should not be exported as SVGs from figma. This creates a huge delay in loading when the plugin tries to render an SVG that is normally a png. Instead import the png but make sure that the name of the png does not include any string that is referenced in the gatsby-config.js for the `gatsby-plugin-react-svg`
+
+## Image Optimsation
+
+Following the use of `gatsby-image` plugin [here](https://www.gatsbyjs.com/docs/gatsby-image/), the original sized jpgs (which can be quite large) are optimised for the website before loading. However due to the fact that using `useStaticQuery` hook of this plugin does not allow variables in the query, the filename could not be edited for reuse.
+
+Following the suggestion made [here on stack overflow](https://stackoverflow.com/questions/55122752/reusable-gatsby-image-component-with-dynamic-image-sources), the file ImageOptimisation.js is created whereby all images are sent to be optimised before loading. Thus the filename and className can be sent as props. The only issue to be aware of here is that if there are tons of images, it can slow the loading as it optimises all in one go.
