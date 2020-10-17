@@ -1,5 +1,5 @@
 # v0.1 - Alpha - Bulbasaur Sprint
-## *Contributors:* Hanlin Cheng, David Ghazi, Harsh Chawla, Rishi Kapoor, Demi Wu, Brice Boudet, Khoi Nguyen, Rishi Khan
+## *Contributors:* Hanlin Cheng, David Ghazi, Harsh Chawla, Rishi Kapoor, Demi Wu, Brice Boutet, Khoi Nguyen, Rishi Khan
 
 - Achieved sprint goal of having an About Us page completed with general site elements for reusability.
  - Navbar with active links
@@ -7,7 +7,7 @@
  - TTM logo with header text
  - Components for text , cheetos and headers
  - Components for background images
- - How are we different section with card compoennts
+ - How are we different section with card components
  - See how we've grown timeline
  - Footer with social icons and active links
 - No mobile responsiveness implemented
