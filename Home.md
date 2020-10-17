@@ -46,11 +46,11 @@ We recommend to use standard constant values for font sizes instead of css calc 
 ### Clean code
 
 - Make your code easy to read and to follow for yourself and other developers.
-- Use mingful names for components, classes, functions and variables.
-- To be consistent programmers should follow each other and try to harmonize practices, techniques and styles.
+- Use meaningful names for components, classes, functions and variables.
+- To be consistent, follow follow others programmers and try to harmonize practices, techniques and styles.
 - When necessary explain your code with comments.
 - Review your code before commiting. 
-- Do not push commented out code except it is someone else code you need to isolate to fix an issue. 
+- Do not push commented out code except if it is someone else code you need to isolate to fix an issue. 
 - Fix all the warnings caused by your code.
 - Delete replaced solutions, preferably before its replacement.
 
