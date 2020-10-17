@@ -39,7 +39,7 @@ This site is deployed on **Netlify** and there is automatic deployment whenever 
 
 ### Following Figma design
 
-To be close to the visual and aesthetic effect desired by the designer or client, sections, images and fonts sizes and ratio should be close to figma definition. That's mean heights, widths, margins should not be much different from Figama markup. Ask to another developer or the designer if not found.
+To be close to the visual and aesthetic effect desired by the designer, sections, images and fonts sizes and images ratio should be close to figma definition. That's mean heights, widths, margins should not be much different from Figama markup. Ask to another developer or the designer if not found.
 
 We recommend to use standard constant values for font sizes instead of css calc formulas. 
 
