@@ -14,3 +14,9 @@ import SomeClass from '../../src/component';
 - Class and components - UpperCamelCase
 - Function & Variables - lowerCamelCase
 - CSS classes - dashed-names (DO NOT USE single letter names or non descriptive)
+
+## Following the mock-up
+To reproduce the visual effect and the esthetic expected by the designer, the styles and layout should be close enough from Figma mock-up regarding:
+- The spacing: margins and padding
+- Images, html elements, component aspect ratio: width and height 
+- The fonts: family, size, weights, color 
