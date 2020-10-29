@@ -19,4 +19,4 @@ import SomeClass from '../../src/component';
 To reproduce the visual effect and the esthetic expected by the designer, the styles and layouts should be close enough to the Figma mock-up regarding:
 - Sizing and aspect ratio: width and height
 - Spacing: margins and padding
-- The fonts: family, size, weights, color 
+- The fonts: family, size, weight, color 
