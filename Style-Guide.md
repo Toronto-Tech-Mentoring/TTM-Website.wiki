@@ -20,3 +20,4 @@ To reproduce the visual effect and the esthetic expected by the designer, the st
 - Sizing and aspect ratio: width and height
 - Spacing: margins and padding
 - The fonts: family, size, weight, color 
+
