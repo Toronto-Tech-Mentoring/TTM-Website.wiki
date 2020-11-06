@@ -25,7 +25,7 @@ To reproduce the visual effect and the esthetic expected by the designer, the st
 
 ## An easy way to determine your CSS calc formula
 
-To follow the mock-up heights, widths, and margins responsively and while using CSS calc formula, you can use the google spreadsheet found here (or an Excel file) to determine exactly the coefficients. The tool gives you a line equation based on a table you need to fill by giving the values at two different viewport (screen size) points.
+To follow the mock-up heights, widths, and margins responsively and while using CSS calc formula, you can use the google spreadsheet found here (or an Excel file) to determine exactly the coefficients. The tool gives you a line equation based on a table you need to fill by giving the values at two different viewport (screen size) points. Check the example below if you want to build your own tool using MicroSoft Excel.
 
 [[images/calc-formula.png|width=400px]]
 
