@@ -23,3 +23,4 @@ To reproduce the visual effect and the esthetic expected by the designer, the st
 
 [[images/mock-up.png]]
 
+<img src="images/mock-up.png]" width="48">
