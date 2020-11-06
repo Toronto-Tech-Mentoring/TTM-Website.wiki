@@ -21,6 +21,6 @@ To reproduce the visual effect and the esthetic expected by the designer, the st
 - Spacing: margins and padding
 - The fonts: family, size, weight, color 
 
-[[images/mock-up.png|width=50px]]
+[[images/mock-up.png|width=500px]]
 
 
