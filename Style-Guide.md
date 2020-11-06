@@ -15,7 +15,7 @@ import SomeClass from '../../src/component';
 - Function & Variables - lowerCamelCase
 - CSS classes - dashed-names (DO NOT USE single letter names or non descriptive)
 
-## Following the mock-up
+## Following Figma mock-up
 To reproduce the visual effect and the esthetic expected by the designer, the styles and layouts should be close enough to the Figma mock-up regarding:
 - Sizing and aspect ratio: width and height
 - Spacing: margins and padding
