@@ -21,7 +21,7 @@ To reproduce the visual effect and the esthetic expected by the designer, the st
 - Spacing: margins and padding
 - The fonts: family, size, weight, color 
 
-[[images/mock-up.png|width=400px]]
+[[images/mock-up.png|width=450px]]
 
 ## An easy way to determine your CSS calc formula
 
