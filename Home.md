@@ -17,6 +17,13 @@ This should install the **gatsby cli** but in the case that it doesn't, run:
 You can serve up your local dev environment now through
 ```gatsby develop```
 
+### Using Docker
+If you prefer to use Docker container to run Gatsby (which is good for being platform independent and reducing the installs on your machine). Follow these steps:
+1. Install docker and docker-compose
+2. Navigate to a directory and clone the repo
+3. `docker-compose build`
+4. `docker-compose up`
+5. Open a browser and go to `localhost:3000`
 
 ### Docs
 🚀 More information about the Gatsby starter can be found [here](https://www.gatsbyjs.com/docs/)
